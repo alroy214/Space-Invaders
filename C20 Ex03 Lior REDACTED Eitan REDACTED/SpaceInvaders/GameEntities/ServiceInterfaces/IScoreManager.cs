@@ -1,7 +1,6 @@
 ﻿//*** Guy Ronen © 2008-2011 ***//
 using System;
 using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities.Ships;
-using Microsoft.Xna.Framework;
 
 namespace Infrastructure.ServiceInterfaces
 {
