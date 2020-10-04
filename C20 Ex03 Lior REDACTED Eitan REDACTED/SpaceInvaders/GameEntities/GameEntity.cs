@@ -18,7 +18,6 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities
         {
             base.LoadContent();
             Pixels = new Color[Texture.Width * Texture.Height];
-            Texture.GetData(Pixels);
         }
 
         public override void Draw(GameTime i_GameTime)

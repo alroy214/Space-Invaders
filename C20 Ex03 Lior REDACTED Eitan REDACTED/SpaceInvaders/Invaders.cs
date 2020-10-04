@@ -12,6 +12,7 @@ using Microsoft.Xna.Framework.Input;
 
 namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED
 {
+    //FIX FONT TODO
     public class Invaders : BaseGame
     {
         private int k_WindowSizeX = 800;

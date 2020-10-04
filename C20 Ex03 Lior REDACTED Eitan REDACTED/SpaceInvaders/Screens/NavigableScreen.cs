@@ -74,6 +74,14 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens
             }
         }
 
+        protected void DisposeItems()
+        {
+            foreach(GameItem item in r_GameItems)
+            {
+                item.Dispose();
+            }
+        }
+
         public void AddGameItem(GameItem i_Item)
         {
             r_GameItems.Add(i_Item);
