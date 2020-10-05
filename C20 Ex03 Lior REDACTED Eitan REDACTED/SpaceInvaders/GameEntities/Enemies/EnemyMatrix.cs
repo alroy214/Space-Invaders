@@ -1,4 +1,5 @@
 ﻿using System;
+using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens;
 using Infrastructure.ObjectModel.Screens;
 using Microsoft.Xna.Framework;
 
@@ -23,7 +24,7 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities
             markEnemiesClosestToTheBorder(eDirection.RIGHT);
             markEnemiesClosestToTheBorder(eDirection.LEFT);
             markEnemiesClosestToTheBorder(eDirection.BOTTOM);
-            AllEnemiesDestroyed += ((Invaders)i_GameScreen.Game).HandleGameOver; // TODO: Fix later
+            AllEnemiesDestroyed += ((PlayScreen)i_GameScreen).HandleGameOver;
         }
 
         public enum eDirection
