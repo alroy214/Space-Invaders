@@ -51,11 +51,6 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.Infrastructure.ObjectModel.Scree
             CenterRectangle();
         }
 
-        protected override void LoadContent()
-        {
-            base.LoadContent();
-        }
-
         public override void Update(GameTime i_GameTime)
         {
             base.Update(i_GameTime);
