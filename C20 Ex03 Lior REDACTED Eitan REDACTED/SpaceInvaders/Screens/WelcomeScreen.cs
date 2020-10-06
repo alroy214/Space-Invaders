@@ -22,7 +22,7 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens
 
             float viewportWidthMargin = GraphicsDevice.Viewport.Width / 2f;
          //   string test =""+( 35f * Math.Pow(1.06, 3));
-         //    string test =""+(3%2);
+         //    string test =""+(5);
 
             TextItem startButton = new TextItem(this, k_StartMessage, new Vector2(viewportWidthMargin, 300),
                                        CurrentNumberOfItemsOnScreen(), Color.LightSeaGreen) { KeyRedirection = Keys.Enter };
