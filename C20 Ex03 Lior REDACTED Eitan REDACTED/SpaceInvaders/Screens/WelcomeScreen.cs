@@ -50,11 +50,5 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens
         private void menuButton_OnClicked(object sender, EventArgs e)
         {
         }
-
-        private ClickableItem CreateItem(string i_AssetName)
-        {
-            return new ClickableItem(i_AssetName, this, CurrentNumberOfItemsOnScreen());
-        }
-
     }
 }
