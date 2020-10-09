@@ -139,7 +139,6 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens
 
         private void updateKeyboardNavigation()
         {
-
             if (InputManager.KeyPressed(m_NavigateDownKey))
             {
                 checkKeyPressedWithNoItemsSelected();

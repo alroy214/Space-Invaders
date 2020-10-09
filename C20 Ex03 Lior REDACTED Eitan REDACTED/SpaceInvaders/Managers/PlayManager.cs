@@ -1,7 +1,4 @@
-﻿using System;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities.Ships;
-using Infrastructure.ObjectModel;
-using Infrastructure.ObjectModel.Screens;
+﻿using Infrastructure.ObjectModel;
 using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 
