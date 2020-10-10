@@ -44,7 +44,6 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens.MenuScreen
             TextItem textItem = new TextItem(this, i_Message, NumberOfItemsOnScreen(), i_ActiveColor);
             textItem.AddToOnClick(i_EventHandler);
             textItem.IsToggleItem = i_IsToggleItem;
-            textItem.RedirectsToScreen = !i_IsToggleItem;
             textItem.PrefixMessage = i_PrefixMessage;
             AddGameItem(textItem);
             return textItem;
