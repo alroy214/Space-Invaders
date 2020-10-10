@@ -1,6 +1,8 @@
 ﻿using System;
 using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities;
 using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.Infrastructure.ObjectModel.Screens.Items;
+using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens.MenuScreens;
+using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Input;
 
@@ -77,6 +79,7 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens
 
         private void menuButton_OnClicked(object sender, EventArgs e)
         {
+            SetScreen(new MainMenu(Game), false);
         }
 
         private string getWinningPlayerMessage()

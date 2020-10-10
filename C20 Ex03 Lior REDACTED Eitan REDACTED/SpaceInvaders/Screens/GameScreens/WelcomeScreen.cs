@@ -37,7 +37,7 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens
 
         private void startButton_OnClicked(object sender, EventArgs e)
         {
-            SetScreen(new LevelTransitionScreen(Game));
+            m_ScreensManager.SetCurrentScreen(new LevelTransitionScreen(Game));
         }
 
         private void exitButton_OnClicked(object sender, EventArgs e)

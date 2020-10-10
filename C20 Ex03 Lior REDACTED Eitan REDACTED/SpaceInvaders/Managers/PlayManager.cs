@@ -23,6 +23,11 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED
             Game.Services.AddService(typeof(IPlayManager), this);
         }
 
+        public void IncreaseDifficultyLevel()
+        {
+            m_PlayDifficultyLevel++;
+        }
+
         public int ToggleNumberOfPlayers()
         {
             if (m_CurrentNumberOfPlayers == 1)

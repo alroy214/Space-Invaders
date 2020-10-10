@@ -35,7 +35,8 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens
 
         private void deactivateScreen(object sender, EventArgs e)
         {
-            Deactivate();
+          //  Deactivate();
+          ExitScreen();
         }
     }
 }
