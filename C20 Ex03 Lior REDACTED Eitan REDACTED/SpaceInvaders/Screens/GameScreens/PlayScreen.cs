@@ -39,7 +39,6 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens
             r_PlayerFormation.OnAllShipDestroyed(HandleGameOver);
         }
 
-        //FIX TRANSITIONS TODO
         public void HandleLevelWin(object sender, EventArgs e)
         {
             r_PlayManager.IncreaseDifficultyLevel();
@@ -79,10 +78,10 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens
 
             if (InputManager.KeyPressed(Keys.P))
             {
+                Enabled = false;
                 PauseScreen pauseScreen = new PauseScreen(Game);
                 pauseScreen.StateChanged += onPauseScreenChanged;
                 ScreensManager.SetCurrentScreen(pauseScreen);
-                Enabled = false;
             }
         }
     }
