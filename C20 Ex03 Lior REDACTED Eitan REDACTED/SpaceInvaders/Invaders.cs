@@ -39,6 +39,7 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED
 
             Window.Title = k_WindowTitle;
             r_Screens.SetCurrentScreen(new WelcomeScreen(this));
+          //  r_Screens.SetCurrentScreen(new GameOverScreen(this, new []{10, 2}));
         }
 
         protected override void LoadContent()

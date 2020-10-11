@@ -126,7 +126,7 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities
             }
 
             m_CurrentNumberOfEnemies--;
-     //       if (m_CurrentNumberOfEnemies == 0)
+            if (m_CurrentNumberOfEnemies == 0)
             {
                 AllEnemiesDestroyed?.Invoke(this, EventArgs.Empty);
             }
