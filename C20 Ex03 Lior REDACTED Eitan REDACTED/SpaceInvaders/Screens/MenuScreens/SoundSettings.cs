@@ -1,5 +1,6 @@
 ﻿using System;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.Infrastructure.ObjectModel.Screens.Items;
+using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameViews;
+using Infrastructure.ObjectModel.Screens;
 using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 

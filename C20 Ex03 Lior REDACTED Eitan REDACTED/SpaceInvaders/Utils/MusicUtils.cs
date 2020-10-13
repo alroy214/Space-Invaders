@@ -1,4 +1,4 @@
-﻿using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Managers;
+﻿using Infrastructure.Managers;
 using Microsoft.Xna.Framework.Audio;
 using Microsoft.Xna.Framework.Content;
 using Microsoft.Xna.Framework.Input;

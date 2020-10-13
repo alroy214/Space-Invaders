@@ -1,8 +1,4 @@
-﻿using System;
-using System.Linq;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities.Ships;
-using Infrastructure.ObjectModel;
+﻿using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities;
 using Infrastructure.ObjectModel.Screens;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
@@ -43,6 +39,5 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED
                 (Width * r_NumberInCluster * k_LeftMarginMultiplier),
                 k_InitTopMargin + r_NumberOfPlayer * (k_LifeTopMargin + Height));
         }
-
     }
 }

@@ -1,6 +1,7 @@
 ﻿using System;
 using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.Infrastructure.ObjectModel.Screens.Items;
+using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameViews;
+using Infrastructure.ObjectModel.Screens;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 
@@ -30,7 +31,7 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens.MenuScreen
             if (Math.Abs(TransitionPosition - 1) > 0)
             {
                 r_Background.Opacity = TransitionPosition;
-                if(m_ScreenHeader != null)
+                if (m_ScreenHeader != null)
                 {
                     m_ScreenHeader.Opacity = TransitionPosition;
                 }

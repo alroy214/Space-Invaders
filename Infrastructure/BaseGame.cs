@@ -1,9 +1,8 @@
-﻿using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Managers;
-using Infrastructure.Managers;
+﻿using Infrastructure.Managers;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Input;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.Infrastructure
+namespace Infrastructure
 {
     public class BaseGame : Game
     {
