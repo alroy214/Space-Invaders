@@ -52,13 +52,6 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens
             Game.Window.ClientSizeChanged += changePosition;
         }
 
-        public enum eEnemyType
-        {
-            Pink,
-            Blue,
-            Yellow
-        }
-
         private void changePosition(object i_Sender, EventArgs i_E)
         {
             changePosition();
