@@ -36,6 +36,7 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.Infrastructure
             {
                 Exit();
             }
+
             r_Graphics.GraphicsDevice.Clear(Color.Black);
             base.Update(i_GameTime);
         }

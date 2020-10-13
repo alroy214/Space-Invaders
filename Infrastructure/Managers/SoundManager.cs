@@ -130,7 +130,6 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Managers
         private float changeVolumeLevel(float i_CurrentVolume, float i_VolumeChange)
         {
             i_CurrentVolume = i_CurrentVolume * 100 + i_VolumeChange;;
-
             if (i_CurrentVolume > k_MaxSoundsVolumeLevel)
             {
                 i_CurrentVolume = k_MinSoundsVolumeLevel;

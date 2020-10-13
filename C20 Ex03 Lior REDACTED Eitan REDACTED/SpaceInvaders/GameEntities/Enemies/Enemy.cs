@@ -1,6 +1,5 @@
 ﻿using System;
 using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens;
 using Infrastructure.ObjectModel.Animators;
 using Infrastructure.ObjectModel.Animators.ConcreteAnimators;
 using Infrastructure.ObjectModel.Screens;
@@ -76,6 +75,7 @@ namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities
         {
             float xPosition = r_ColPosition * k_EnemyPixelHeight * k_EnemyBelowMarginMultiplier;
             float yPosition = r_RowPosition * k_EnemyPixelHeight * k_EnemyBelowMarginMultiplier + k_MatrixTopMargin;
+
             return new Vector2(xPosition, yPosition);
         }
 
