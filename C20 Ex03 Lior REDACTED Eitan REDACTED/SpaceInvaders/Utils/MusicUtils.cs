@@ -5,7 +5,7 @@ using Microsoft.Xna.Framework.Input;
 
 namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders
 {
-    class MusicUtils
+    public static class MusicUtils
     {
         public const Keys k_MusicMuteKey = Keys.M;
         public const string k_SoundEffectRoot = @"C:/temp/XNA_Assets/Ex03/Sounds/";

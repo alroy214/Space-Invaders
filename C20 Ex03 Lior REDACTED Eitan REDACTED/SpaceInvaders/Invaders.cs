@@ -1,20 +1,10 @@
-﻿using System;
-using System.Drawing;
+﻿using System.Drawing;
 using System.Windows.Forms;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities.Ships;
 using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.Infrastructure;
 using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Managers;
 using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Stats;
-using Infrastructure.Managers;
-using Infrastructure.ObjectModel.Screens;
 using Microsoft.Xna.Framework;
-using Microsoft.Xna.Framework.Audio;
 using Microsoft.Xna.Framework.Graphics;
-using Microsoft.Xna.Framework.Input;
-using Keys = Microsoft.Xna.Framework.Input.Keys;
 
 namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED
 {
