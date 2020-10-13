@@ -3,6 +3,7 @@ using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities.Ships;
 using Infrastructure.ObjectModel.Screens;
 using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
+
 namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities
 {
     public class Bullet : GameEntity, ICollidable2D
