@@ -1,10 +1,5 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Text;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.Infrastructure;
 using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.Infrastructure.ObjectModel.Screens.Items;
-using Infrastructure.Managers;
-using Infrastructure.ObjectModel.Screens;
 using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 
