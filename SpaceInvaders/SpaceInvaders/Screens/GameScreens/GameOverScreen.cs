@@ -1,14 +1,14 @@
 ﻿using System;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameViews;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens.MenuScreens;
+using SpaceInvaders.GameEntities;
+using SpaceInvaders.GameViews;
+using SpaceInvaders.SpaceInvaders.Screens.MenuScreens;
 using Infrastructure.ObjectModel;
 using Infrastructure.ObjectModel.Screens;
 using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Input;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens
+namespace SpaceInvaders.SpaceInvaders.Screens
 {
     public class GameOverScreen : NavigableScreen
     {

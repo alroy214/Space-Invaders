@@ -1,8 +1,8 @@
-﻿using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.GameEntities.Ships;
+﻿using SpaceInvaders.SpaceInvaders.GameEntities.Ships;
 using Infrastructure.ObjectModel.Screens;
 using Microsoft.Xna.Framework;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities
+namespace SpaceInvaders.GameEntities
 {
     public class BulletMagazine : GameComponent
     {

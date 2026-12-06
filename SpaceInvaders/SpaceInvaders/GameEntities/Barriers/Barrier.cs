@@ -2,10 +2,10 @@
 using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders;
+using SpaceInvaders.SpaceInvaders;
 using Infrastructure.ObjectModel.Screens;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities
+namespace SpaceInvaders.GameEntities
 {
     public class Barrier : GameEntity, ICollidable2D
     {

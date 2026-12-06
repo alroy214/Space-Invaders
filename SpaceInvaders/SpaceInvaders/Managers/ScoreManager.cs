@@ -1,10 +1,10 @@
 ﻿using System;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.GameEntities.Ships;
+using SpaceInvaders.SpaceInvaders.GameEntities.Ships;
 using Infrastructure.ObjectModel;
 using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED
+namespace SpaceInvaders
 {
     public class ScoreManager : GameService, IScoreManager
     {

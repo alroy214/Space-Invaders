@@ -1,4 +1,4 @@
-﻿using C20_Ex03_Lior_REDACTED_Eitan_REDACTED;
+﻿using SpaceInvaders;
 using Infrastructure.ObjectModel.Screens;
 using Microsoft.Xna.Framework;
 

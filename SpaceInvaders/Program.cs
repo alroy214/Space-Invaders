@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED
+namespace SpaceInvaders
 {
     public static class Program
     {

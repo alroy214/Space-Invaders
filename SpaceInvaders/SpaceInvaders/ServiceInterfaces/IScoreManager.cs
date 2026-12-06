@@ -1,5 +1,5 @@
 ﻿using System;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.GameEntities.Ships;
+using SpaceInvaders.SpaceInvaders.GameEntities.Ships;
 
 namespace Infrastructure.ServiceInterfaces
 {

@@ -1,12 +1,12 @@
 ﻿using System;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders;
+using SpaceInvaders.SpaceInvaders;
 using Infrastructure.ObjectModel.Animators.ConcreteAnimators;
 using Infrastructure.ObjectModel.Screens;
 using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities.Ships
+namespace SpaceInvaders.GameEntities.Ships
 {
     public class MotherShip : GameEntity, ICollidable2D, GameEntity.IScorableEntity
     {

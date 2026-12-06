@@ -2,12 +2,12 @@
 using System.ComponentModel;
 using System.Linq;
 using System.Reflection;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameViews;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.GameEntities.Ships;
+using SpaceInvaders.GameViews;
+using SpaceInvaders.SpaceInvaders.GameEntities.Ships;
 using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens.MenuScreens
+namespace SpaceInvaders.SpaceInvaders.Screens.MenuScreens
 {
     public class MainMenu : MenuScreen
     {

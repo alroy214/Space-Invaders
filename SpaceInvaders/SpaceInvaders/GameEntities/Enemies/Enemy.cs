@@ -1,12 +1,12 @@
 ﻿using System;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders;
+using SpaceInvaders.SpaceInvaders;
 using Infrastructure.ObjectModel.Animators;
 using Infrastructure.ObjectModel.Animators.ConcreteAnimators;
 using Infrastructure.ObjectModel.Screens;
 using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities
+namespace SpaceInvaders.GameEntities
 {
     public class Enemy : GameEntity, ICollidable2D, GameEntity.IScorableEntity
     {
