@@ -1,7 +1,7 @@
 ﻿using System;
-using C20_Ex02_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.GameEntities.Ships;
+using SpaceInvaders.SpaceInvaders;
+using SpaceInvaders.SpaceInvaders;
+using SpaceInvaders.SpaceInvaders.GameEntities.Ships;
 using Infrastructure.ObjectModel.Animators;
 using Infrastructure.ObjectModel.Animators.ConcreteAnimators;
 using Infrastructure.ObjectModel.Screens;
@@ -9,7 +9,7 @@ using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Input;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities.Ships
+namespace SpaceInvaders.GameEntities.Ships
 {
     public class PlayerShip : GameEntity, ICollidable2D
     {

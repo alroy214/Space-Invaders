@@ -1,10 +1,10 @@
 ﻿using System;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameViews;
+using SpaceInvaders.GameViews;
 using Infrastructure.ObjectModel.Screens;
 using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens.MenuScreens
+namespace SpaceInvaders.SpaceInvaders.Screens.MenuScreens
 {
     public class SoundSettings : MenuScreen
     {

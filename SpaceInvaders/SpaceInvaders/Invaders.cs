@@ -1,12 +1,12 @@
 ﻿using System.Drawing;
 using System.Windows.Forms;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens;
+using SpaceInvaders.SpaceInvaders;
+using SpaceInvaders.SpaceInvaders.Screens;
 using Infrastructure;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED
+namespace SpaceInvaders
 {
     public class Invaders : BaseGame
     {

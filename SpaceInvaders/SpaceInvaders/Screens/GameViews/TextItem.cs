@@ -4,7 +4,7 @@ using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameViews
+namespace SpaceInvaders.GameViews
 {
     public class TextItem : GameItem
     {

@@ -1,10 +1,10 @@
 ﻿using System;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.GameEntities.Ships;
+using SpaceInvaders.SpaceInvaders.GameEntities.Ships;
 using Infrastructure.ObjectModel.Screens;
 using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Stats
+namespace SpaceInvaders.SpaceInvaders.Stats
 {
     public class ScoreHeader : GameComponent
     {

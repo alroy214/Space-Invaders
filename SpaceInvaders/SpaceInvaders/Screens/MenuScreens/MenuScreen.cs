@@ -1,11 +1,11 @@
 ﻿using System;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameViews;
+using SpaceInvaders.GameEntities;
+using SpaceInvaders.GameViews;
 using Infrastructure.ObjectModel.Screens;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens.MenuScreens
+namespace SpaceInvaders.SpaceInvaders.Screens.MenuScreens
 {
     public class MenuScreen : NavigableScreen
     {

@@ -1,10 +1,10 @@
-﻿using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.GameEntities.Ships;
+﻿using SpaceInvaders.GameEntities;
+using SpaceInvaders.SpaceInvaders.GameEntities.Ships;
 using Infrastructure.ObjectModel.Screens;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED
+namespace SpaceInvaders
 {
     public class ScoreBoard : GameEntity
     {

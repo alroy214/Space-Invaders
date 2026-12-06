@@ -1,14 +1,14 @@
 ﻿using System;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities.Ships;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.GameEntities.Ships;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Stats;
+using SpaceInvaders.GameEntities;
+using SpaceInvaders.GameEntities.Ships;
+using SpaceInvaders.SpaceInvaders.GameEntities.Ships;
+using SpaceInvaders.SpaceInvaders.Stats;
 using Infrastructure.ObjectModel.Screens;
 using Infrastructure.ServiceInterfaces;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Input;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens
+namespace SpaceInvaders.SpaceInvaders.Screens
 {
     public class PlayScreen :  GameScreen
     {

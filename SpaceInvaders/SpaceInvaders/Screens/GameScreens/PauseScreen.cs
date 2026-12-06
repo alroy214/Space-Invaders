@@ -1,11 +1,11 @@
 ﻿using System;
-using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameViews;
+using SpaceInvaders.GameViews;
 using Infrastructure.ObjectModel.Screens;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders.Screens
+namespace SpaceInvaders.SpaceInvaders.Screens
 {
     public class PauseScreen : NavigableScreen
     {

@@ -1,9 +1,9 @@
-﻿using C20_Ex03_Lior_REDACTED_Eitan_REDACTED.GameEntities;
+﻿using SpaceInvaders.GameEntities;
 using Infrastructure.ObjectModel.Screens;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 
-namespace C20_Ex03_Lior_REDACTED_Eitan_REDACTED
+namespace SpaceInvaders
 {
     public class Life : GameEntity
     {
