@@ -2,7 +2,7 @@
 using Infrastructure.ObjectModel.Screens;
 using Microsoft.Xna.Framework;
 
-namespace C20_Ex02_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders
+namespace SpaceInvaders.SpaceInvaders
 {
     public class LifeCluster : GameComponent
     {

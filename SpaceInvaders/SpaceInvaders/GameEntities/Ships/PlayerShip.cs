@@ -1,5 +1,5 @@
 ﻿using System;
-using C20_Ex02_Lior_REDACTED_Eitan_REDACTED.SpaceInvaders;
+using SpaceInvaders.SpaceInvaders;
 using SpaceInvaders.SpaceInvaders;
 using SpaceInvaders.SpaceInvaders.GameEntities.Ships;
 using Infrastructure.ObjectModel.Animators;
