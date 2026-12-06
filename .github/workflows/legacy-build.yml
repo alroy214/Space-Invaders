@@ -1,0 +1,19 @@
+name: Legacy Windows build
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2022
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: microsoft/setup-msbuild@v2
+      - uses: NuGet/setup-nuget@v2
+      - name: Restore legacy packages
+        run: nuget restore Infrastructure/packages.config -PackagesDirectory SpaceInvaders/packages -NonInteractive
+      - name: Build solution
+        run: msbuild SpaceInvaders/SpaceInvaders.sln /restore /p:Configuration=Release /p:RestorePackagesConfig=true /verbosity:minimal
