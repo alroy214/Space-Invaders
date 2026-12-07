@@ -1,6 +1,6 @@
 # Space Invaders
 
-A C# academic game project inspired by the classic arcade shooter, with a separate reusable game infrastructure layer.
+A C# / XNA academic game inspired by the classic arcade shooter. The project separates gameplay entities and rules from reusable game infrastructure, including screen navigation, input, collisions, sound and animation.
 
 ## Features
 
@@ -12,11 +12,13 @@ A C# academic game project inspired by the classic arcade shooter, with a separa
 ## Architecture
 
 - **Game layer:** gameplay entities, screens, scoring and play management.
-- **Infrastructure:** input, collision, sound and screen management; reusable sprite and animation components.
+- **Infrastructure:** service interfaces for input, collision and sound; event-driven collision notifications; stack-based screen navigation; composable sprite animations.
+
+The infrastructure includes course framework code with original copyright notices retained in the source files.
 
 ## Getting started
 
-Open the included Visual Studio solution and restore its original dependencies. This is a historical project from 2020; current build compatibility has not been verified.
+Open the included Visual Studio solution and restore its original XNA dependencies. This is a historical project from 2020; current build compatibility has not been verified.
 
 ## Status
 
